@@ -1,0 +1,31 @@
+[
+  {
+    "namespace": "enot.bitcoin",
+    "type": "record",
+    "name": "bitcoinBlock",
+    "doc": "",
+    "fields": [
+      {
+        "name": "LongList",
+        "type": "record",        
+        "aliases": [
+          "LinkedLongs"
+        ],
+        "fields": [
+          { "name": "version",           "type": "string" },
+          { "name": "prev_block_hash",   "type": "string" },
+          { "name": "merkle_root",       "type": "string" },
+          { "name": "timestamp",         "type": "int" },
+          { "name": "difficulty_target", "type": "string" },
+          { "name": "nonce",             "type": "int" }
+        ]
+      },
+      { "name" : "transaction_count", "type": "int" },
+      { "name" : "transactions", 
+        "type": "array",
+        "items": "x",
+        "default": []
+      }
+    ]
+  }
+]
