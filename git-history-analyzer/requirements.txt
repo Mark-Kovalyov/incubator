@@ -1,0 +1,6 @@
+matplot
+pytest
+pytest-cov
+plotext
+seaborn
+numpy
